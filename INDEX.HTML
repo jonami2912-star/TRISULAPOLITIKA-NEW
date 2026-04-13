@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trisula Politika Nusantara</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f8f8f8;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: white;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo svg {
+      width: 40px;
+    }
+
+    .logo span {
+      font-size: 18px;
+      font-weight: bold;
+      color: #8B0000;
+      font-family: Georgia, serif;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .menu a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    /* HERO */
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+      background: linear-gradient(to right, #8B0000, #C9A227);
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 36px;
+      font-family: Georgia, serif;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-top: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 25px;
+      background: white;
+      color: #8B0000;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    /* SECTION */
+    section {
+      padding: 60px 40px;
+    }
+
+    h2 {
+      font-family: Georgia, serif;
+      margin-bottom: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      margin: 10px 0;
+      border-left: 5px solid #8B0000;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #222;
+      color: white;
+    }
+
+    /* RESPONSIVE */
+    @media(max-width:768px){
+      .navbar {
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <div class="navbar">
+    <div class="logo">
+      <!-- SVG LOGO -->
+      <svg viewBox="0 0 100 100">
+        <g fill="#8B0000">
+          <path d="M50 10 L56 42 L50 36 L44 42 Z"/>
+          <rect x="47" y="36" width="6" height="50"/>
+          <path d="M25 22 L30 42 L25 36 L20 42 Z"/>
+          <rect x="22" y="36" width="6" height="50"/>
+          <path d="M75 22 L80 42 L75 36 L70 42 Z"/>
+          <rect x="72" y="36" width="6" height="50"/>
+        </g>
+      </svg>
+
+      <span>Trisula Politika</span>
+    </div>
+
+    <div class="menu">
+      <a href="#">Beranda</a>
+      <a href="#">Artikel</a>
+      <a href="#">Podcast</a>
+      <a href="#">Kontak</a>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Trisula Politika Nusantara</h1>
+    <p>Ruang kajian filsafat, religi, dan konstitusi Indonesia</p>
+    <a href="#" class="btn">Baca Artikel</a>
+  </section>
+
+  <!-- ABOUT -->
+  <section>
+    <h2>Tentang Kami</h2>
+    <p>
+      Trisula Politika hadir sebagai ruang intelektual untuk mengkaji nilai-nilai konstitusi,
+      filsafat, dan arah kebangsaan Indonesia secara kritis dan mendalam.
+    </p>
+  </section>
+
+  <!-- ARTIKEL -->
+  <section>
+    <h2>Artikel Terbaru</h2>
+
+    <div class="card">Pemikiran Konstitusi dalam Perspektif Modern</div>
+    <div class="card">Relasi Agama dan Negara di Indonesia</div>
+    <div class="card">Filsafat Politik Nusantara</div>
+  </section>
+
+  <!-- PODCAST -->
+  <section>
+    <h2>Podcast</h2>
+    <p>Diskusi mendalam seputar isu kebangsaan, konstitusi, dan pemikiran strategis.</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 Trisula Politika Nusantara
+  </footer>
+
+</body>
+</html>
